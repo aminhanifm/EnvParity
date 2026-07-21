@@ -3,7 +3,7 @@
 [![CI](https://github.com/aminhanifm/EnvParity/actions/workflows/ci.yml/badge.svg)](https://github.com/aminhanifm/EnvParity/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-**[Try the interactive demo](https://aminhanifm.github.io/projects/EnvParity/)** · [View on npm](https://www.npmjs.com/package/envparity)
+**[Try the interactive demo](https://aminhanifm.github.io/projects/EnvParity/)** · [View on npm](https://www.npmjs.com/package/@aminhanifm/envparity)
 
 EnvParity is a fast, deterministic CLI and GitHub Action that detects drift between environment-variable references in source code and the variables documented in an example file.
 
@@ -31,13 +31,13 @@ EnvParity requires Node.js 22 or newer.
 Once the package is published:
 
 ```sh
-npx envparity check
+npx @aminhanifm/envparity check
 ```
 
 Or install it globally:
 
 ```sh
-npm install --global envparity
+npm install --global @aminhanifm/envparity
 envparity check
 ```
 
