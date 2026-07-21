@@ -28,7 +28,7 @@ Findings, source references, and output arrays use deterministic ordering.
 
 EnvParity requires Node.js 22 or newer.
 
-Once the package is published:
+Run EnvParity without installing it:
 
 ```sh
 npx @aminhanifm/envparity check
