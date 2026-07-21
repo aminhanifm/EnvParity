@@ -1,0 +1,73 @@
+{
+  "name": "envparity",
+  "version": "0.1.0",
+  "description": "Detect drift between environment-variable references and .env.example.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Amin Hanif",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aminhanifm/EnvParity.git"
+  },
+  "homepage": "https://github.com/aminhanifm/EnvParity#readme",
+  "bugs": {
+    "url": "https://github.com/aminhanifm/EnvParity/issues"
+  },
+  "keywords": [
+    "environment-variables",
+    "dotenv",
+    "cli",
+    "github-action",
+    "static-analysis"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "envparity": "./dist/cli/index.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "action.yml",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "build": "tsup && node scripts/write-action-package.mjs",
+    "demo": "vite --config demo/vite.config.ts",
+    "build:demo": "vite build --config demo/vite.config.ts",
+    "check": "npm run format:check && npm run lint && npm run typecheck && npm test && npm run build && npm run build:demo"
+  },
+  "dependencies": {
+    "@actions/core": "^1.11.1",
+    "commander": "^14.0.0",
+    "typescript": "^5.8.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@vitest/coverage-v8": "^3.2.4",
+    "eslint": "^9.30.0",
+    "prettier": "^3.6.2",
+    "tsup": "^8.5.0",
+    "typescript-eslint": "^8.35.1",
+    "vite": "^7.3.6",
+    "vitest": "^3.2.4"
+  },
+  "overrides": {
+    "esbuild": ">=0.28.1 <0.29",
+    "undici": ">=6.27.0 <7"
+  }
+}
