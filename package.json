@@ -24,7 +24,7 @@
     "node": ">=22"
   },
   "bin": {
-    "envparity": "./dist/cli/index.js"
+    "envparity": "dist/cli/index.js"
   },
   "exports": {
     ".": {
