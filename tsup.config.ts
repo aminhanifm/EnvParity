@@ -4,7 +4,6 @@ export default defineConfig([
   {
     entry: {
       index: "src/index.ts",
-      "cli/index": "src/cli.ts",
     },
     format: ["esm"],
     target: "node22",
@@ -12,6 +11,18 @@ export default defineConfig([
     dts: true,
     sourcemap: true,
     clean: true,
+    external: ["commander", "typescript"],
+  },
+  {
+    entry: {
+      "cli/index": "src/cli.ts",
+    },
+    format: ["esm"],
+    target: "node22",
+    platform: "node",
+    dts: true,
+    sourcemap: true,
+    clean: false,
     external: ["commander", "typescript"],
     banner: {
       js: "#!/usr/bin/env node",
