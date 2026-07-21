@@ -20,7 +20,7 @@ export function renderMarkdown(report: EnvParityReport): string {
     for (const finding of report.findings) {
       const icon = finding.severity === "error" ? "❌ Error" : "⚠️ Warning";
       lines.push(
-        `| ${icon} | ${escapeCell(finding.variable ?? "—")} | ${escapeCell(finding.message)} |`,
+        `| ${icon} | ${escapeCell(finding.variable ?? "N/A")} | ${escapeCell(finding.message)} |`,
       );
     }
     lines.push("");

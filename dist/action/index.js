@@ -232834,7 +232834,7 @@ function renderMarkdown(report) {
     for (const finding of report.findings) {
       const icon = finding.severity === "error" ? "\u274C Error" : "\u26A0\uFE0F Warning";
       lines.push(
-        `| ${icon} | ${escapeCell(finding.variable ?? "\u2014")} | ${escapeCell(finding.message)} |`
+        `| ${icon} | ${escapeCell(finding.variable ?? "N/A")} | ${escapeCell(finding.message)} |`
       );
     }
     lines.push("");
