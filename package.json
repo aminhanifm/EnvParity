@@ -1,5 +1,5 @@
 {
-  "name": "envparity",
+  "name": "@aminhanifm/envparity",
   "version": "0.1.0",
   "description": "Detect drift between environment-variable references and .env.example.",
   "type": "module",

@@ -216,7 +216,7 @@ copyJsonButton.addEventListener("click", () => {
 });
 requiredElement("[data-copy-command]").addEventListener("click", (event) => {
   void copyText(
-    "npx envparity check",
+    "npx @aminhanifm/envparity check",
     event.currentTarget as HTMLButtonElement,
     "Copied",
   );
